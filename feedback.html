@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tourease - Feedback</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Tourease</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="trips.html">Trip Planner</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="login.html" id="login-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Feedback</h2>
+    <div class="card">
+      <form id="feedback-form">
+        <div class="form-row"><label>Your Name</label><input type="text" id="fb-name" required></div>
+        <div class="form-row"><label>Message</label><input type="text" id="fb-message" required></div>
+        <button class="btn primary" type="submit">Send Feedback</button>
+      </form>
+    </div>
+
+    <h3>Recent Feedback</h3>
+    <ul id="feedback-list"></ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Tourease.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

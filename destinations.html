@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tourease - Destinations</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Tourease</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="trips.html">Trip Planner</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="login.html" id="login-link">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Popular Destinations</h2>
+    <div class="table-wrap">
+      <table class="dest-table">
+        <thead><tr><th>Place</th><th>Country</th><th>Best Time</th><th>Description</th></tr></thead>
+        <tbody id="dest-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Tourease.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    // sample destinations (mirrored in JS file too)
+    const sample = [
+      {name:'Goa', country:'India', best:'Nov-Feb', desc:'Beaches, water sports, nightlife.'},
+      {name:'Manali', country:'India', best:'Mar-Jun', desc:'Hills, snow, scenic views.'},
+      {name:'Paris', country:'France', best:'Apr-Jun', desc:'City of lights, museums, cafes.'},
+      {name:'Bali', country:'Indonesia', best:'Apr-Oct', desc:'Beaches, temples, culture.'}
+    ];
+    const tbody = document.getElementById('dest-body');
+    sample.forEach(d => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${d.name}</td><td>${d.country}</td><td>${d.best}</td><td>${d.desc}</td>`;
+      tbody.appendChild(tr);
+    });
+  </script>
+</body>
+</html>

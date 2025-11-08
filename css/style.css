@@ -1,0 +1,39 @@
+:root{
+  --blue: #1e6fb3;
+  --navy: #125a8a;
+  --white: #ffffff;
+  --muted: #6b7280;
+  --card: #f8fbff;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif; margin:0; color:#0b2540; background:#f1f6fb;}
+.container{max-width:1000px; margin:20px auto; padding:0 15px;}
+.site-header{background:linear-gradient(90deg,var(--blue),var(--navy)); color:var(--white); padding:14px 0;}
+.header-inner{display:flex;align-items:center;justify-content:space-between;}
+.logo{margin:0;font-size:24px;font-weight:700;}
+.nav a{color:var(--white); text-decoration:none; margin-left:14px; font-weight:600;}
+.hero{background:var(--card); padding:30px; border-radius:8px; margin-top:20px; text-align:center;}
+.hero h2{margin:0 0 8px 0; font-size:28px; color:var(--navy);}
+.hero p{margin:0 0 16px 0; color:var(--muted);}
+.btn{display:inline-block;padding:10px 16px;border-radius:6px;text-decoration:none;}
+.btn.primary{background:var(--blue); color:var(--white); font-weight:700;}
+.features{display:flex;gap:16px;margin-top:20px;flex-wrap:wrap;}
+.card{background:var(--white); padding:16px; border-radius:8px; box-shadow:0 4px 14px rgba(13,42,64,0.06); flex:1; min-width:220px;}
+.form-row{margin-bottom:10px;}
+.form-row label{display:block;margin-bottom:6px;font-weight:600;}
+input[type=text], input[type=email], input[type=password], input[type=date], input[type=number] {
+  width:100%; padding:10px; border:1px solid #dfe7f2; border-radius:6px; background:#fff;
+}
+.site-footer{padding:12px 0; text-align:center; color:var(--muted); margin-top:30px;}
+.table-wrap{overflow:auto;}
+.dest-table{width:100%; border-collapse:collapse; margin-top:10px;}
+.dest-table th, .dest-table td{padding:10px; border-bottom:1px solid #e6eef9; text-align:left;}
+.split{display:flex;gap:20px;}
+.notice{background:#fff;color:#0b2540;padding:10px;border-radius:6px;margin:10px 0; border:1px solid #e6eef9;}
+#trips-list .trip{background:#fff;padding:12px;border-radius:8px;margin-bottom:10px;border:1px solid #e6eef9;}
+@media(max-width:760px){
+  .header-inner{flex-direction:column;align-items:flex-start;gap:10px;}
+  .features{flex-direction:column;}
+  .split{flex-direction:column;}
+  .logo{font-size:20px;}
+}
